@@ -245,3 +245,11 @@ All `18` test files (`118` tests) run deterministically offline in Vitest:
 - [Contribution Guidelines (`CONTRIBUTIONS.md`)](CONTRIBUTIONS.md)
 - [Third-Party Notices (`NOTICE.md`)](NOTICE.md)
 - [MIT Licence (`LICENSE`)](LICENSE)
+
+---
+
+## Author
+
+- **Name:** MICHAEL FRANCOO
+- **GitHub:** [@francoomichaeltech](https://github.com/francoomichaeltech)
+- **Email:** francoomichaeltech@gmail.com
